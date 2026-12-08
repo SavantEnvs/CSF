@@ -1,0 +1,11 @@
+project: savantenvs/CSF
+target: csf_params
+
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_csf_params
+    libfuzzer: true
+    timeout: 10
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/csf_params/testsuite
